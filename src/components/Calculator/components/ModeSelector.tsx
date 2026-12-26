@@ -34,6 +34,8 @@ export const ModeSelector: React.FC<ModeSelectorProps> = ({ currentMode, onModeC
           { key: 'Y1S2O', label: 'Y1S2 Only', description: 'Single semester' },
           { key: 'Y2S1O', label: 'Y2S1 Only', description: 'Single semester' },
           { key: 'Y2S2O', label: 'Y2S2 Only', description: 'Single semester' },
+          { key: 'Y3S1SE', label: 'Y3S1 SE', description: 'Single semester' },
+          { key: 'Y3S2SE', label: 'Y3S2 SE', description: 'Single semester' },
         ],
         [
           { key: 'Y2S1', label: 'Up to Y2S1', description: 'All semesters so far' },
